@@ -21,7 +21,7 @@ Proyek ini diharapkan dapat membantu untuk memudahkan proses pengecekan media ta
 ![Skema Rangkaian IoT](./images/rangkaian_iot.jpg)
 
 ## Dokumentasi
-Hasil dokumentasi:
+Hasil dokumentasi:\
 <img src="./images/proker.jpeg" width="350">
 
 ## Kendala
