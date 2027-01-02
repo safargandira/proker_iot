@@ -19,7 +19,11 @@ Proyek ini diharapkan dapat membantu untuk memudahkan proses pengecekan media ta
 
 ## Rangkaian
 ![Skema Rangkaian IoT](./images/rangkaian_iot.jpg)
- 
+
+## Dokumentasi
+Hasil dokumentasi:
+<img src="./images/proker.jpeg" width="350"
+
 ## Kendala
 Pada tahap pengujian, fitur penyiraman otomatis belum dapat berfungsi karena pompa air gagal menyala. Setelah dilakukan evaluasi dari skema rangkaian yang digunakan, terdapat beberapa kemungkinan penyebab teknis:
 - Tegangan Suplai Relay Tidak Mencukupi
